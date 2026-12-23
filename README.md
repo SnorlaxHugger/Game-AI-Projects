@@ -47,14 +47,15 @@ Code: [`pathfinding/`](pathfinding)
 
 ## 3. Terrain analysis and occupancy maps
 
-![Influence spreading from a clicked tile](docs/occupancy.gif)
+![Normalized propagation spreading out from a clicked tile](docs/occupancy.gif)
 
-<img src="docs/visibility.png" alt="Visibility map" width="49%"> <img src="docs/terrain-analysis.png" alt="Enemy searching and chasing the player" width="49%">
+<img src="docs/visibility.png" alt="Openness map" width="49%"> <img src="docs/terrain-analysis.png" alt="Enemy searching and chasing the player" width="49%">
 
-*Left: visibility map. Right: the enemy's search map as it hunts and chases the player.*
+*Left: openness map. Right: the enemy's search map as it hunts and chases the player.*
 
 - Openness and visibility maps, based on distance to walls and line of sight
 - Per-agent vision, using a field-of-view cone that walls block
+- Propagation of influence from a clicked tile, with a normalized version so the strongest tile always reads as full
 - Occupancy maps that spread and decay over time, so an enemy keeps a rough
   idea of where the player might be after losing sight of them
 - An enemy that searches the most likely spots, then chases once it sees the player
