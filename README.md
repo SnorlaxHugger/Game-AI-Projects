@@ -8,7 +8,7 @@ holds only the code I wrote.
 
 ## 1. Behaviour trees: Plinko
 
-![Plinko](docs/plinko.png)
+![Plinko](docs/plinko.gif)
 
 I built a Plinko game after playing one at an arcade. You get 10 balls, and
 clicking anywhere drops one from the top of the board. Balls fall with gravity
