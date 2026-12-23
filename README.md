@@ -47,7 +47,11 @@ Code: [`pathfinding/`](pathfinding)
 
 ## 3. Terrain analysis and occupancy maps
 
-![Terrain analysis](docs/terrain-analysis.png)
+![Influence spreading from a clicked tile](docs/occupancy.gif)
+
+<img src="docs/visibility.png" alt="Visibility map" width="49%"> <img src="docs/terrain-analysis.png" alt="Enemy searching and chasing the player" width="49%">
+
+*Left: visibility map. Right: the enemy's search map as it hunts and chases the player.*
 
 - Openness and visibility maps, based on distance to walls and line of sight
 - Per-agent vision, using a field-of-view cone that walls block
